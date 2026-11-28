@@ -1,0 +1,38 @@
+[
+  {
+    "id": "draft",
+    "usage": {
+      "input": 10,
+      "output": 4
+    },
+    "calls": [
+      {
+        "id": "w",
+        "name": "write_file",
+        "args": {
+          "path": "artifacts/draft.txt",
+          "text": "Inventory draft\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": "submission",
+    "usage": {
+      "input": 12,
+      "output": 4
+    },
+    "calls": [
+      {
+        "id": "f",
+        "name": "finish",
+        "args": {
+          "reason": "Submit note",
+          "paths": [
+            "artifacts/missing.txt"
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+/.build/
+/target/
+/runs/RUN-*/
+/test-runs/RUN-*/
+!docs/evidence/
+.engine.lock

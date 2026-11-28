@@ -1,0 +1,21 @@
+schema_version = 1
+id = "mock"
+version = "1.0.0"
+backend = "mock"
+[workspace]
+network = false
+references_readonly = true
+[tools]
+enabled = ["list_files","read_file","write_file","view_image","complete_stage","finish","abandon"]
+[limits]
+seconds = 90
+max_stages = 12
+model_calls = 24
+tool_calls = 48
+tokens = 40000
+tool_seconds = 10
+tool_bytes = 262144
+artifact_bytes = 8388608
+context_bytes = 4194304
+plan_bytes = 65536
+output_bytes = 262144

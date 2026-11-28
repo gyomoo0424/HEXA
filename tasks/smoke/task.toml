@@ -1,0 +1,11 @@
+schema_version = 1
+id = "smoke"
+version = "1.0.0"
+[inputs]
+specification = "specification.md"
+references = "references/"
+[output]
+directory = "artifacts/"
+requires_files = true
+[source]
+name = "HEXA public transport acceptance fixture"

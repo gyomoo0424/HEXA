@@ -1,0 +1,2 @@
+Write artifacts/tetris.html in the HEXA workspace. Submit that single path with the finish tool.
+The collected file must work when opened directly in a desktop browser with networking disabled.

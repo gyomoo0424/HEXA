@@ -1,0 +1,11 @@
+schema_version = 1
+id = "mock-invalid-plan"
+version = "1.0.0"
+provider = "mock"
+model_id = "fixture-invalid-plan-v1"
+max_output_tokens = 1024
+script = "replays/invalid-plan.json"
+[pricing]
+input_usd_per_million = 0
+output_usd_per_million = 0
+source = "Local replay fixture; no provider charge"

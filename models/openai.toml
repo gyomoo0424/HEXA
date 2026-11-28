@@ -1,0 +1,7 @@
+schema_version = 1
+id = "openai"
+version = "1.0.0"
+provider = "openai"
+model_id = "gpt-4.1-2025-04-14"
+api_key_env = "OPENAI_API_KEY"
+max_output_tokens = 2048

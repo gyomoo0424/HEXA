@@ -1,0 +1,16 @@
+schema_version = 1
+id = "smoke"
+version = "1.0.0"
+[execution]
+mode = "static"
+workspace_scope = "run"
+[context]
+auto_summarization = false
+[[stages]]
+id = "smoke"
+prompt = "prompt.md"
+session = "fresh"
+completion = "explicit"
+terminal = true
+[stages.inputs]
+instructions = "task.specification"

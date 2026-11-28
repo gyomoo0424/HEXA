@@ -1,0 +1,30 @@
+[
+  {
+    "id": "slow",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 20000,
+    "calls": [
+      {
+        "id": "write-1",
+        "name": "write_file",
+        "args": {
+          "path": "artifacts/inventory.md",
+          "text": "# Inventory note\n\n2 items, 20 units in total.\n"
+        }
+      },
+      {
+        "id": "finish-1",
+        "name": "finish",
+        "args": {
+          "paths": [
+            "artifacts/inventory.md"
+          ],
+          "reason": "Inventory note submitted."
+        }
+      }
+    ]
+  }
+]

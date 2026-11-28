@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "path_base": "P04_Synthetic",
+  "default": "deny",
+  "scenarios": {
+    "Example_Task": {
+      "approved_generation_files": [
+        {
+          "path": "01_Scenarios/Example_Task/Source/Prompt.txt",
+          "role": "user_prompt",
+          "destination": "specification.txt",
+          "bytes": 63,
+          "sha256": "926faf1467edecc29de4d9a2320c4343e274543ce33941e07fe9981c2d6eadc7"
+        }
+      ]
+    }
+  }
+}

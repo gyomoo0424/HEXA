@@ -1,0 +1,8 @@
+schema_version = 1
+[run]
+task = "inventory"
+protocol = "single"
+environment = "docker"
+model = "mock-single"
+[metadata]
+label = "Docker capability smoke test"

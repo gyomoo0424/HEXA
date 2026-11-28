@@ -1,0 +1,7 @@
+schema_version = 1
+id = "anthropic"
+version = "1.0.0"
+provider = "anthropic"
+model_id = "claude-sonnet-4-5-20250929"
+api_key_env = "ANTHROPIC_API_KEY"
+max_output_tokens = 2048

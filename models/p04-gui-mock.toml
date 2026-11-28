@@ -1,0 +1,13 @@
+display_name = "P04 synthetic validation"
+id = "p04-gui-mock"
+max_output_tokens = 1024
+model_id = "fixture-single-v1"
+provider = "mock"
+schema_version = 1
+script = "replays/single.json"
+version = "1.0.0"
+
+[pricing]
+input_usd_per_million = 0.0
+output_usd_per_million = 0.0
+source = "Local replay fixture; no provider charge"

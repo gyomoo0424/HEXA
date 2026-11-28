@@ -1,0 +1,9 @@
+schema_version = 1
+[run]
+task = "inventory"
+protocol = "single"
+environment = "mock"
+model = "mock-single"
+[metadata]
+label = "Single inventory"
+repetition = 1

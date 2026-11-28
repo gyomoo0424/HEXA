@@ -1,0 +1,26 @@
+{
+  "stages": [
+    {
+      "id": "analyze",
+      "prompt": "Read {{ inputs.references }} and return counts.",
+      "inputs": {
+        "references": "task.references"
+      },
+      "outputs": {
+        "analysis": "json"
+      },
+      "session": "fresh",
+      "completion": "explicit"
+    },
+    {
+      "id": "deliver",
+      "prompt": "Write the inventory note using {{ inputs.analysis }}.",
+      "inputs": {
+        "analysis": "stage.analyze.analysis"
+      },
+      "session": "persistent",
+      "completion": "explicit",
+      "terminal": true
+    }
+  ]
+}

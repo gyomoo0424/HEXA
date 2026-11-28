@@ -1,0 +1,7 @@
+schema_version = 1
+id = "mock-partial"
+version = "1.0.0"
+provider = "mock"
+model_id = "fixture-partial-v1"
+max_output_tokens = 1024
+script = "replays/partial.json"

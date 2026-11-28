@@ -1,0 +1,9 @@
+schema_version = 1
+[run]
+task = "inventory"
+protocol = "planned-inventory"
+environment = "mock"
+model = "mock-invalid-plan"
+[metadata]
+label = "Rejected plan"
+repetition = 1

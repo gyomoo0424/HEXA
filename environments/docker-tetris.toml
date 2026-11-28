@@ -1,0 +1,31 @@
+schema_version = 1
+id = "docker-tetris"
+version = "1.0.0"
+backend = "docker"
+
+[workspace]
+network = false
+references_readonly = true
+
+[tools]
+enabled = ["list_files", "read_file", "write_file", "code_exec", "finish", "abandon"]
+
+[limits]
+seconds = 600
+max_stages = 1
+model_calls = 8
+tool_calls = 24
+tokens = 64000
+tool_seconds = 15
+tool_bytes = 262144
+artifact_bytes = 8388608
+context_bytes = 4194304
+plan_bytes = 65536
+output_bytes = 262144
+
+[docker]
+image = "docker.io/library/python@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217"
+cpus = 1
+memory_mb = 512
+pids = 64
+disk_mb = 128

@@ -1,0 +1,7 @@
+schema_version = 1
+id = "gemini"
+version = "1.0.0"
+provider = "gemini"
+model_id = "gemini-2.5-flash"
+api_key_env = "GEMINI_API_KEY"
+max_output_tokens = 2048

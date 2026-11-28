@@ -1,0 +1,40 @@
+backend = "docker"
+id = "p04-gui-docker"
+schema_version = 1
+version = "1.0.0"
+
+[docker]
+cpus = 1
+disk_mb = 128
+image = "python@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217"
+memory_mb = 512
+pids = 64
+
+[limits]
+artifact_bytes = 8388608
+context_bytes = 4194304
+max_stages = 12
+model_calls = 24
+output_bytes = 262144
+plan_bytes = 65536
+seconds = 100
+tokens = 40000
+tool_bytes = 262144
+tool_calls = 48
+tool_seconds = 10
+
+[tools]
+enabled = [
+    "list_files",
+    "read_file",
+    "write_file",
+    "code_exec",
+    "view_image",
+    "complete_stage",
+    "finish",
+    "abandon",
+]
+
+[workspace]
+network = false
+references_readonly = true

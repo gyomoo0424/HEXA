@@ -1,0 +1,66 @@
+[
+  {
+    "id": "s1",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "read-1",
+        "name": "read_file",
+        "args": {
+          "path": "inputs/references/inventory.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "text": "{\"analysis\":{\"items\":2,\"units\":20}}"
+  },
+  {
+    "id": "s3",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "write-1",
+        "name": "write_file",
+        "args": {
+          "path": "artifacts/inventory.md",
+          "text": "# Inventory note\n\n2 items, 20 units in total.\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "finish-1",
+        "name": "finish",
+        "args": {
+          "paths": [
+            "artifacts/inventory.md"
+          ],
+          "reason": "Inventory note submitted."
+        }
+      }
+    ]
+  }
+]

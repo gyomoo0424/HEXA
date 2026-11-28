@@ -1,0 +1,88 @@
+[
+  {
+    "id": "plan",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "text": "{\"stages\":[{\"id\":\"analyze\",\"prompt\":\"Read {{ inputs.references }} and return counts.\",\"inputs\":{\"references\":\"task.references\"},\"outputs\":{\"analysis\":\"json\"},\"session\":\"fresh\",\"completion\":\"explicit\"},{\"id\":\"deliver\",\"prompt\":\"Write the inventory note using {{ inputs.analysis }}.\",\"inputs\":{\"analysis\":\"stage.analyze.analysis\"},\"session\":\"persistent\",\"completion\":\"explicit\",\"terminal\":true}]}"
+  },
+  {
+    "id": "s1",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "read-1",
+        "name": "read_file",
+        "args": {
+          "path": "inputs/references/inventory.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "complete",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "stage-1",
+        "name": "complete_stage",
+        "args": {
+          "outputs": {
+            "analysis": {
+              "items": 2,
+              "units": 20
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "write-1",
+        "name": "write_file",
+        "args": {
+          "path": "artifacts/inventory.md",
+          "text": "# Inventory note\n\n2 items, 20 units in total.\n"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "usage": {
+      "input": 18,
+      "output": 7
+    },
+    "delay_ms": 220,
+    "calls": [
+      {
+        "id": "finish-1",
+        "name": "finish",
+        "args": {
+          "paths": [
+            "artifacts/inventory.md"
+          ],
+          "reason": "Inventory note submitted."
+        }
+      }
+    ]
+  }
+]

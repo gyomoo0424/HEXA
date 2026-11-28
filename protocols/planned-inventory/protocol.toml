@@ -1,0 +1,13 @@
+schema_version = 1
+id = "planned-inventory"
+version = "1.0.0"
+[execution]
+mode = "plan_then_execute"
+workspace_scope = "run"
+[context]
+auto_summarization = false
+[planning]
+prompt = "prompts/plan.md"
+max_regenerations = 0
+[planning.inputs]
+specification = "task.specification"

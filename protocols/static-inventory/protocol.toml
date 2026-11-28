@@ -1,0 +1,37 @@
+schema_version = 1
+id = "static-inventory"
+version = "1.0.0"
+[execution]
+mode = "static"
+workspace_scope = "run"
+[context]
+auto_summarization = false
+[[stages]]
+id = "analyze"
+prompt = "prompts/analyze.md"
+session = "fresh"
+completion = "response"
+[stages.inputs]
+specification = "task.specification"
+references = "task.references"
+[stages.outputs]
+analysis = "json"
+[stages.output_schemas.analysis]
+type = "object"
+required = ["items", "units"]
+additionalProperties = false
+[stages.output_schemas.analysis.properties.items]
+type = "integer"
+minimum = 0
+[stages.output_schemas.analysis.properties.units]
+type = "integer"
+minimum = 0
+[[stages]]
+id = "deliver"
+prompt = "prompts/deliver.md"
+session = "fresh"
+completion = "explicit"
+terminal = true
+[stages.inputs]
+analysis = "stage.analyze.analysis"
+specification = "task.specification"

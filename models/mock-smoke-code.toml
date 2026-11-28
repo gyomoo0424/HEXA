@@ -1,0 +1,11 @@
+schema_version = 1
+id = "mock-smoke-code"
+version = "1.0.0"
+provider = "mock"
+model_id = "fixture-smoke-code-v1"
+max_output_tokens = 512
+script = "replays/smoke-code.json"
+[pricing]
+input_usd_per_million = 0
+output_usd_per_million = 0
+source = "Local replay fixture"

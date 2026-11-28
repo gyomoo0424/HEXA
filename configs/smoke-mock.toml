@@ -1,0 +1,8 @@
+schema_version = 1
+[run]
+task = "smoke"
+protocol = "smoke"
+environment = "mock"
+model = "mock-smoke"
+[metadata]
+label = "Common smoke"

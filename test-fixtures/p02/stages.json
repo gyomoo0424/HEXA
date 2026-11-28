@@ -1,0 +1,48 @@
+{
+  "stages": [
+    {
+      "id": "alpha",
+      "prompt": "ALPHA-PRIVATE {{ inputs.spec }}",
+      "inputs": {
+        "spec": "task.specification"
+      },
+      "outputs": {
+        "a": "text"
+      },
+      "session": "fresh",
+      "completion": "response"
+    },
+    {
+      "id": "beta",
+      "prompt": "BETA-PRIVATE Inspect the shared draft.",
+      "outputs": {
+        "b": "text"
+      },
+      "session": "persistent",
+      "completion": "response"
+    },
+    {
+      "id": "join",
+      "prompt": "JOIN-STAGE {{ inputs.a }} and {{ inputs.b }}",
+      "inputs": {
+        "a": "stage.alpha.a",
+        "b": "stage.beta.b"
+      },
+      "outputs": {
+        "j": "text"
+      },
+      "session": "fresh",
+      "completion": "response"
+    },
+    {
+      "id": "deliver",
+      "prompt": "DELIVER-STAGE {{ inputs.j }}",
+      "inputs": {
+        "j": "stage.join.j"
+      },
+      "session": "persistent",
+      "completion": "explicit",
+      "terminal": true
+    }
+  ]
+}

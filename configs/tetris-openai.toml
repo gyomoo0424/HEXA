@@ -1,0 +1,10 @@
+schema_version = 1
+
+[run]
+task = "tetris"
+protocol = "single"
+environment = "docker-tetris"
+model = "openai-gpt54-mini"
+
+[metadata]
+label = "Tetris HTML generation"

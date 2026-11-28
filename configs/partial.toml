@@ -1,0 +1,8 @@
+schema_version = 1
+[run]
+task = "inventory"
+protocol = "single"
+environment = "mock"
+model = "mock-partial"
+[metadata]
+label = "Partial artifact evidence"

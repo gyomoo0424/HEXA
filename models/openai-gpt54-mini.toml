@@ -1,0 +1,13 @@
+schema_version = 1
+id = "openai-gpt54-mini"
+version = "1.0.0"
+provider = "openai"
+model_id = "gpt-5.4-mini-2026-03-17"
+api_key_env = "OPENAI_API_KEY"
+max_output_tokens = 16384
+reasoning_effort = "low"
+
+[pricing]
+input_usd_per_million = 0.75
+output_usd_per_million = 4.50
+source = "OpenAI standard text token rates, checked 2026-11-28: https://developers.openai.com/api/docs/models/gpt-5.4-mini"
